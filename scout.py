@@ -332,15 +332,27 @@ def run_agent(url: str, dry_run: bool = False):
 
     max_turns = 10
     for turn in range(max_turns):
-        response = client.models.generate_content(
-            model=MODEL,
-            contents=contents,
-            config=types.GenerateContentConfig(
-                system_instruction=SYSTEM_PROMPT,
-                tools=[tools],
-                temperature=0.2,
-            ),
-        )
+        # retry with backoff on rate limits
+        import time
+        for attempt in range(3):
+            try:
+                response = client.models.generate_content(
+                    model=MODEL,
+                    contents=contents,
+                    config=types.GenerateContentConfig(
+                        system_instruction=SYSTEM_PROMPT,
+                        tools=[tools],
+                        temperature=0.2,
+                    ),
+                )
+                break
+            except Exception as e:
+                if "429" in str(e) and attempt < 2:
+                    wait = (attempt + 1) * 10
+                    print(f"  ⏳ rate limited, retrying in {wait}s...")
+                    time.sleep(wait)
+                else:
+                    raise
 
         # collect all parts from the response
         parts = response.candidates[0].content.parts
