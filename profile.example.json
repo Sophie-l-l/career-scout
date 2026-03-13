@@ -1,0 +1,140 @@
+{
+  "name": "Sophie Lin",
+  "education": {
+    "school": "New York University Abu Dhabi",
+    "degree": "B.S. Computer Science",
+    "minors": ["Engineering", "Applied Mathematics"],
+    "gpa": 3.783,
+    "graduation": "May 2026",
+    "coursework": [
+      "Operating Systems",
+      "Computer Networking",
+      "Software Architecture",
+      "Database Systems",
+      "Software Engineering",
+      "Algorithmic Problem Solving",
+      "Applied Machine Learning"
+    ]
+  },
+  "languages": ["Python", "TypeScript", "JavaScript", "Go", "C", "C++", "SQL", "Dart"],
+  "skills": {
+    "backend": ["Express", "FastAPI", "Node.js", "REST API design", "Flask"],
+    "frontend": ["React", "Next.js", "Tailwind CSS", "Flutter/Dart"],
+    "databases": ["PostgreSQL", "MongoDB", "SQLite", "MySQL", "Prisma", "Knex"],
+    "cloud": ["Google Cloud (Run, SQL)", "Docker", "GitHub Actions CI/CD", "Vercel"],
+    "ml_ai": ["PyTorch", "Gemini API", "LangChain", "GPT-4o", "LightGBM", "XGBoost"],
+    "systems": ["POSIX sockets", "TCP/IP", "pthreads", "multithreading"],
+    "testing": ["Vitest", "Supertest", "httptest", "pytest"],
+    "patterns": ["circuit breaker", "retry with backoff", "rate limiting", "RBAC", "JWT"]
+  },
+  "experience": [
+    {
+      "role": "Software Engineer Intern",
+      "company": "Freshtiq (startup)",
+      "period": "Sep-Dec 2025",
+      "highlights": [
+        "Sole mobile engineer, production Flutter app, 12500+ LOC",
+        "Dio interceptor chain, structured logging, atomic batch-claiming",
+        "Race condition prevention, Socket.io real-time, optimistic UI"
+      ]
+    },
+    {
+      "role": "Product & Engineering Lead",
+      "company": "mMEDCON (nonprofit)",
+      "period": "May-Oct 2025",
+      "highlights": [
+        "Led team of 4, 34 stakeholder interviews, NYU Startup Sprint (1/17)",
+        "Built website (React+TS) and platform frontend (Next.js)"
+      ]
+    },
+    {
+      "role": "Research Assistant (VLM Fine-tuning)",
+      "company": "NYU Abu Dhabi",
+      "period": "Jan 2026-Present",
+      "highlights": [
+        "Fine-tuning Qwen2.5-VL, VGGT, Depth Anything V2",
+        "PyTorch, HPC (A100/V100), SLURM"
+      ]
+    },
+    {
+      "role": "Summer Research Assistant",
+      "company": "NYU Tandon Wireless Lab",
+      "period": "Jun-Aug 2025",
+      "highlights": [
+        "Bandwidth estimation for RTC, Offline RL approaches"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "EduCode",
+      "description": "AI-powered adaptive learning platform (capstone)",
+      "tech": ["Next.js", "Express", "FastAPI", "PostgreSQL", "Gemini API", "Docker", "GCP"],
+      "highlights": [
+        "Three-service cloud architecture deployed on Google Cloud",
+        "Tiered AI/LLM pipeline: rule engine (92% accuracy) + Gemini fallback",
+        "Bayesian Knowledge Tracing for mastery modeling"
+      ]
+    },
+    {
+      "name": "WorldBite",
+      "description": "Enterprise order management with resilience patterns",
+      "tech": ["Node.js", "TypeScript", "Express", "PostgreSQL", "Docker", "Prometheus"],
+      "highlights": [
+        "Circuit breaker, retry with backoff, rate limiting",
+        "100% endpoint test coverage, Strategy + DAO patterns",
+        "Docker multi-stage build, Prometheus metrics"
+      ]
+    },
+    {
+      "name": "P2P File Sharing (C)",
+      "description": "TCP socket network programming in C",
+      "tech": ["C", "POSIX sockets", "pthreads", "TCP/IP"],
+      "highlights": [
+        "Custom binary wire protocol, length-prefixed messages",
+        "Mutex-protected shared state, detached worker threads",
+        "Chunked file transfer, signal-based graceful shutdown"
+      ]
+    },
+    {
+      "name": "Pulse",
+      "description": "Service health monitor in Go",
+      "tech": ["Go", "net/http", "httptest"],
+      "highlights": [
+        "Concurrent health checks via goroutines + channels",
+        "Thread-safe store, 15 unit tests, zero external deps"
+      ]
+    },
+    {
+      "name": "NomNom",
+      "description": "AI therapy chatbot",
+      "tech": ["React", "Node.js", "LangChain", "GPT-4o-mini", "MongoDB"],
+      "highlights": [
+        "LangChain ConversationChain with BufferMemory",
+        "Multi-turn context retention, MongoDB persistence"
+      ]
+    },
+    {
+      "name": "Jane Street Kaggle",
+      "description": "Market forecasting — Silver Medal, Top 4% (109/3412)",
+      "tech": ["PyTorch", "LightGBM", "XGBoost", "CatBoost"],
+      "highlights": [
+        "Ensemble ML on 47M+ samples, R² +8.6%, latency -60%"
+      ]
+    },
+    {
+      "name": "Career Scout",
+      "description": "This tool — AI agent for JD analysis",
+      "tech": ["Python", "Gemini function calling"],
+      "highlights": [
+        "ReAct-style tool loop with 4 tools",
+        "Raw function calling, no framework"
+      ]
+    }
+  ],
+  "awards": [
+    "Kaggle Silver — Jane Street Market Forecasting (Top 4%)",
+    "NYU Startup Sprint 2025 (1 of 17 selected)",
+    "China-Gulf Forum 2025 Tech Team"
+  ]
+}
